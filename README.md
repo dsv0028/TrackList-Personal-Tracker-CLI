@@ -78,3 +78,5 @@ Lunch with a friend - $20
 ## Note on AI Usage
 
 AI assistance (ChatGPT) was used for the initial design of the ASCII art.
+
+##Demo of the core workflow: https://drive.google.com/file/d/1LLy3SCmV_2WatTcbtd5fgSYwqfh9Ob3M/view?usp=drive_link
