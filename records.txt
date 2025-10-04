@@ -1,0 +1,13 @@
+[TASKS]
+Finish the project report
+Buy groceries for the week
+
+[HABITS]
+Read 10 pages daily
+Go for a 30-minute walk
+Hit the gym daily
+
+[EXPENSES]
+coffee - $6
+Lunch with a friend - $20
+
